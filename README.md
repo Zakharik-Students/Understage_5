@@ -1,2 +1,30 @@
-# Understage_5
-Understage 5 from study SQL (+ pandas)
+# Education project (SQL - Understage_5)
+
+--Stock Market Analysys--
+
+The task is as follows: given a ticker and a period retrive the daily
+ price change from the database.
+
+
+--Requirements--
+    
+Python > 3.14.0
+dPostgreSQL > 16
+
+
+--Installation-- (Linux)
+
+    1) git clone https://github.com/Zakharik-Students/Understage_5.git
+    2) python3 -m venv my_env
+    3) source my_env/bin/activate 
+    4) pip install -r requirements.txt
+    5) apt install postgresql
+    6) createdb mydb
+    7) psql -h localhost -U user -d mydb -f sql/schema.sql
+       # import table schema
+    8) psql -h localhost -U user -d mydb -c "\dt"
+       # check import 
+
+
+--Instruction--
+# will be soon
