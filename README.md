@@ -19,9 +19,9 @@ dPostgreSQL > 16
     3) source my_env/bin/activate 
     4) pip install -r requirements.txt
     5) apt install postgresql
-    6) createdb mydb
-    7) psql -h localhost -U user -d mydb -f sql/schema.sql
-       # import table schema
+    6) createdb stage_5 
+    7) psql -h localhost -U [user] -d stage_5 -f sql/schema.sql
+       # import table schema, use your username!
     8) psql -h localhost -U user -d mydb -c "\dt"
        # check import 
 
