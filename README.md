@@ -53,3 +53,9 @@ Understage_5/
         cli.py            # argparse + output
 
 Interaction: config -> repository -> transform -> cli
+
+#--Instruction--
+
+    1) cd your/path/Understage_5/src
+    2) python __main__.py [ticket] [date_from] [date_to] 
+       date format: yyyy-mm-dd
