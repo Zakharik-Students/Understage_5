@@ -1,18 +1,18 @@
 # Education project (SQL - Understage_5)
 
---Stock Market Analysys--
+#--Stock Market Analysys--
 
 The task is as follows: given a ticker and a period retrive the daily
  price change from the database.
 
 
---Requirements--
+#--Requirements--
     
 Python > 3.14.0
 dPostgreSQL > 16
 
 
---Installation-- (Linux)
+#--Installation-- (Linux)
 
     1) git clone https://github.com/Zakharik-Students/Understage_5.git
     2) python3 -m venv my_env
@@ -26,5 +26,14 @@ dPostgreSQL > 16
        # check import 
 
 
---Instruction--
+#--Instruction--
 # will be soon
+
+#--Contract--
+
+-load_prices(ticker, date_from, date_to, engine) -> DataFrame
+    -> return ticket, trade_date, close_price;
+
+-add_daily_change(df) -> DataFrame 
+    -> return "copy with new column"
+
