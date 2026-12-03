@@ -4,7 +4,7 @@ import pandas as pd
 from config import engine
 from sqlalchemy import text
 
-def load_prices(ticker, date_from, date_to, engine):
+def load_prices(ticker, date_from, date_to):
      sql_query = text(
               """SELECT ticker, trade_date, close_price, volume
                 FROM price_log 

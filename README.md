@@ -37,3 +37,19 @@ dPostgreSQL > 16
 -add_daily_change(df) -> DataFrame 
     -> return "copy with new column"
 
+
+#--Structure--
+
+Understage_5/
+    README.md, requirements.txt, .env.example, .gitignore
+    sql/
+        schema.sql
+    src/
+        __init__.py
+        __main__.py
+        config.py         # load_dotenv + engine
+        repository.py     # request -> DataFrame
+        transform.py      # comput changes (new column) 
+        cli.py            # argparse + output
+
+Interaction: config -> repository -> transform -> cli
